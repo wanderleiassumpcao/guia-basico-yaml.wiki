@@ -105,12 +105,12 @@ usuarios:
 ```yaml
 usuarios:
   administradores:
-	- "João"
-	- "Maria"
+    - "João"
+    - "Maria"
   supervisores:
-	- "Mônica"
-	- "Miguel"
-	- "Eva"	
+    - "Mônica"
+    - "Miguel"
+    - "Eva"	
 ```
 
 ---
